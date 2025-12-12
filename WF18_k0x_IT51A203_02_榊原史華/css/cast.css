@@ -1,0 +1,104 @@
+@charset "utf-8";
+
+#cast{
+  font-family: "Shippori Mincho", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2rem;
+  text-align: center;
+  vertical-align: middle;
+  line-height: 50px;
+  color: #000;
+  background-color: #9b9b9b;
+/*背景グラデーション*/
+  background: linear-gradient(to bottom, #000f 0% , #0000 4%, #9b9b9b00 5% , #9b9b9bff 20%);
+
+}
+
+div p{
+  padding: 30px 0 ;
+  color: #e9c61f;
+}
+
+.table-wrapper{
+  margin: 220px 0 0 0;
+}
+
+.left{
+  margin: 100px 0 0 200px;
+}
+
+.text_l{
+  padding: 0 0 10px 40px;
+  display: block;
+  text-align: left;
+  font-size: 2rem;
+  line-height: 45px;
+}
+
+.text_l_2{
+  display: block;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.4rem;
+  line-height: 30px;
+}
+
+.right{
+  margin: 100px 200px 0 0 ;
+}
+
+.text_r{
+  padding: 0 40px 10px 0;
+  display: block;
+  text-align: right;
+  font-size: 2rem;
+  line-height: 45px;
+}
+
+.text_r_2{
+  display: block;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 1.4rem;
+  line-height: 30px;
+}
+
+
+#table01{
+  margin: 50px 0 100px 150px;
+}
+
+#table02{
+  margin: 50px 0 100px 70px;
+}
+
+#table03{
+  margin: 50px 0 100px 75px;
+}
+
+#table04{
+  margin: 50px 0 100px 200px;
+}
+
+#table05{
+  margin: 50px 0 100px 220px;
+}
+
+#table06{
+  margin: 50px 0 100px 270px;
+}
+
+#table07{
+  margin: 50px 0 100px 270px;
+}
+
+#table08{
+  margin: 50px 0 100px 270px;
+}
+
+#table09{
+  margin: 50px 0 0 100px;
+  padding: 0 0 100px 0;
+  background-color: #9b9b9b;
+}

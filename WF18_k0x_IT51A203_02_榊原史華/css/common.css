@@ -1,0 +1,101 @@
+@charset "utf-8";
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  font-family: 'メイリオ','Meiryo','Hiragino Kaku Gothic Pro', sans-serif;
+  color: #000;
+  background-color: #000;
+}
+
+div#wrap{
+  width: 100%;
+  margin: 0 auto 0 auto;
+  background-position: center;
+}
+
+header{
+  height: 115vh;
+  background-color: #000;
+  background-image: url(../images/header00.jpg);
+  background-size: cover;
+  position: relative;
+}
+
+header::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: 115vh;
+  background: linear-gradient(to bottom, #000f 0% , #0000 7%, #0000 73% , #000f 99%);
+}
+
+nav{
+  padding: 40px 0 10px 0px;
+  background-color: #000;
+}
+
+nav ul{
+  padding: 0 0 10px 0 ;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li{
+  margin: 0 30px 0 30px;
+  list-style-type: none;
+}
+
+nav ul li a{
+  padding: 0 0 4px 0;
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 2.5rem;
+  color: #e9c61f;
+  text-decoration: none;
+  border-bottom: 3px solid #e9c61f;
+  border-image: linear-gradient(to right, #e9c61f00 0%, #e9c61fff 20%, #e9c61fff 80%, #e9c61f00 100%);
+  border-image-slice: 1;
+}
+
+nav ul li a:hover{
+  color: #b8860b;
+  border-bottom: 3px solid #b8860b;
+  border-image: linear-gradient(to right, #b8860b00 0%, #b8860bff 20%, #b8860bff 80%, #b8860b00 100%);
+  border-image-slice: 1;
+}
+
+main h1#first{
+  padding: 30px 0 20px 0;
+  margin: 80px 0 30px 0;
+  display: flex;
+  justify-content: center;
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 4rem;
+  color: #e9c61f;
+  padding: 0 0 5px 0;
+}
+
+
+footer{
+  padding: 15px 0 15px 0;
+  background-color: #c53d43;
+}
+
+footer div{
+  font-family: "Lora", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  display: flex;
+  justify-content: center;
+  font-size: 1.5rem;
+}
