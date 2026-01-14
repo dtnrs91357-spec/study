@@ -11,7 +11,7 @@
   color: #000;
   background-color: #9b9b9b;
 /*背景グラデーション*/
-  background: linear-gradient(to bottom, #000f 0% , #0000 4%, #9b9b9b00 5% , #9b9b9bff 20%);
+  background: linear-gradient(to bottom, #000f 0% , #0000 4%, #9b9b9b00 8% , #9b9b9bff 16%);
 
 }
 
@@ -32,16 +32,17 @@ div p{
   padding: 0 0 10px 40px;
   display: block;
   text-align: left;
-  font-size: 2rem;
+  font-size: 1.7rem;
   line-height: 45px;
 }
 
 .text_l_2{
+  padding: 10px 0 0 20px;
   display: block;
   text-align: center;
   vertical-align: middle;
   font-size: 1.4rem;
-  line-height: 30px;
+  line-height: 33px;
 }
 
 .right{
@@ -52,7 +53,7 @@ div p{
   padding: 0 40px 10px 0;
   display: block;
   text-align: right;
-  font-size: 2rem;
+  font-size: 1.7rem;
   line-height: 45px;
 }
 
@@ -61,44 +62,119 @@ div p{
   text-align: center;
   vertical-align: middle;
   font-size: 1.4rem;
-  line-height: 30px;
+  line-height: 33px;
 }
 
 
 #table01{
-  margin: 50px 0 100px 150px;
+  margin: 50px 0 100px 230px;
+  position: relative;
+}
+
+#table01_ab{
+  position: absolute;
+  top: 3.5%;
+  left: -5%;
+  z-index: 1;
 }
 
 #table02{
   margin: 50px 0 100px 70px;
+  position: relative;
+}
+
+#table02_ab{
+  position: absolute;
+  top: 4%;
+  left: 75.6%;
+  z-index: 1;
 }
 
 #table03{
-  margin: 50px 0 100px 75px;
+  margin: 50px 0 100px 170px;
+  position: relative;
+}
+
+#table03_ab{
+  position: absolute;
+  top: 9.8%;
+  left: -5.4%;
+  z-index: 1;
 }
 
 #table04{
   margin: 50px 0 100px 200px;
+  position: relative;
+}
+
+#table04_ab{
+  position: absolute;
+  top: 3.6%;
+  left: 69%;
+  z-index: 1;
 }
 
 #table05{
-  margin: 50px 0 100px 220px;
+  margin: 50px 0 100px 330px;
+  position: relative;
+}
+
+#table05_ab{
+  position: absolute;
+  top: 4%;
+  left: -7.2%;
+  z-index: 1;
 }
 
 #table06{
   margin: 50px 0 100px 270px;
+  position: relative;
+}
+
+#table06_ab{
+  position: absolute;
+  top: 4%;
+  left: 65%;
+  z-index: 1;
 }
 
 #table07{
-  margin: 50px 0 100px 270px;
+  margin: 50px 0 100px 350px;
+  position: relative;
+}
+
+#table07_ab{
+  position: absolute;
+  top: 5.5%;
+  left: -7.7%;
+  z-index: 1;
 }
 
 #table08{
   margin: 50px 0 100px 270px;
+  position: relative;
+}
+
+#table08_ab{
+  position: absolute;
+  top: 4%;
+  left: 66%;
+  z-index: 1;
 }
 
 #table09{
-  margin: 50px 0 0 100px;
+  margin: 50px 0 0 190px;
   padding: 0 0 100px 0;
-  background-color: #9b9b9b;
+  position: relative;
+}
+
+#table09_ab{
+  position: absolute;
+  top: 4%;
+  left: -5%;
+  z-index: 1;
+}
+
+img{
+  border-radius: 125px;
 }

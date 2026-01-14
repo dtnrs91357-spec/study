@@ -2,7 +2,16 @@
 
 
 main table#youtube{
-  margin: 60px 0 20px 290px;
+  margin: 60px 0 20px 210px;
+}
+
+a img{
+  border-radius: 50px;
+}
+
+a img:hover{
+  opacity: 0.5;
+  transition: 0.4;
 }
 
 main h1#second{
@@ -20,7 +29,7 @@ main h1#second{
 
 main table#story{
   padding: 0 50px 0 50px;
-  margin: 50px 100px 90px 100px;
+  margin: 50px 100px 100px 100px;
 }
 
 main table td#story_str{
@@ -43,11 +52,11 @@ div h1#third{
   font-family: "Lora", serif;
   font-optical-sizing: auto;
   font-weight: 400;
-  font-size: 4rem;
+  font-size: 3.5rem;
   color: #000;
-  padding: 50px 0 0 100px;
+  padding: 70px 0 0 150px;
 }
 
 #soukanzu{
-  margin: 50px 0 90px 210px;
+  margin: 45px 0 90px 260px;
 }

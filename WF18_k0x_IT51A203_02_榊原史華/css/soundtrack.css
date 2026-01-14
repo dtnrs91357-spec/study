@@ -1,39 +1,51 @@
 @charset "utf-8";
 
 #music{
-  height: 330vh;
-  background: linear-gradient(to bottom, #000f 0% , #0000 35%, #9b9b9b00 45% , #9b9b9bff 80%);
-}
-
-#youtube2{
-  margin: 100px 0 0 0 ;
+  height: 270vh;
+  background: linear-gradient(to bottom, #000f 0% , #0000 22%, #9b9b9b00 34% , #9b9b9bff 69%);
 }
 
 #insert01{
-  margin: 180px 0 0 220px;
+  margin: 130px 0 0 260px;
   list-style-type: none;
   font-family: "Shippori Mincho", serif;
-  font-weight: bold;
+  font-weight: 400;
   font-style: normal;
-  color: #9b9b9b;
+  color: #c0c0c0;
+}
+
+#insert01 ul li{
+  margin: 15px 0 0 20px;
+  list-style-type: none;
+  font-size: 1.6rem;
 }
 
 #miserere01{
   font-size: 2.5rem;
 }
 
-#insert01 ul li{
-  margin: 0 0 0 20px;
-  list-style-type: none;
-  font-size: 1.6rem;
-}
-
 .miserere{
   padding: 10px;
 }
 
+#picture{
+  position: absolute;
+  top: 0;
+  left: 34%;
+  z-index: 2;
+}
+
+#picture a img{
+  border-radius: 50px;
+}
+
+#picture a img:hover{
+  opacity: 0.5;
+  transition: 0.3;
+}
+
 #insert02{
-  margin: 290px 0 60px 220px;
+  margin: 240px 0 60px 240px;
   font-family: "Shippori Mincho", serif;
   font-weight: 400;
   font-style: normal;
@@ -49,7 +61,6 @@
   margin: 0 0 0 20px;
   list-style-type: none;
   font-size: 1.6rem;
-
 }
 
 #text{
@@ -57,13 +68,28 @@
 }
 
 #sound_link{
-  margin: 40px 0 50px 220px;
+  margin: 40px 0 40px 240px;
 }
 
-#text_link{
+#sound_link a img:hover{
+  opacity: 0.5;
+  transition: 0.3;
+}
+
+#text_link a{
+  padding: 0 0 0 30px;
   font-family: "Lora", serif;
   font-optical-sizing: auto;
   font-weight: 400;
-  display: grid;
+  font-size: 2rem;
+  width: 100%;
   color: #000;
+  text-decoration: none !important;
+  border-bottom: 3px solid #000;
+  display: inline-block;
+}
+
+#text_link a:hover{
+  color: #ddd;
+  border-bottom: 3px solid #ddd;
 }
