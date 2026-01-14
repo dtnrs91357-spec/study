@@ -34,7 +34,11 @@ td{
   text-align: center;
 }
 
-#text{
-  padding: 0 0 10px 0;
+
+.text_last{
+  padding: 15px 0 15px 0;
 }
 
+.photo img{
+  border-radius: 50px;
+}

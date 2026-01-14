@@ -1,12 +1,12 @@
 @charset "utf-8";
 
 #music{
-  height: 270vh;
   background: linear-gradient(to bottom, #000f 0% , #0000 22%, #9b9b9b00 34% , #9b9b9bff 69%);
 }
 
 #insert01{
-  margin: 130px 0 0 260px;
+  width: 1000px;
+  margin: 130px auto 0 auto;
   list-style-type: none;
   font-family: "Shippori Mincho", serif;
   font-weight: 400;
@@ -31,7 +31,7 @@
 #picture{
   position: absolute;
   top: 0;
-  left: 34%;
+  left: 42%;
   z-index: 2;
 }
 
@@ -45,7 +45,8 @@
 }
 
 #insert02{
-  margin: 240px 0 60px 240px;
+  width: 1000px;
+  margin: 240px auto 60px auto;
   font-family: "Shippori Mincho", serif;
   font-weight: 400;
   font-style: normal;
@@ -68,7 +69,8 @@
 }
 
 #sound_link{
-  margin: 40px 0 40px 240px;
+  margin: 40px auto 0 auto;
+  padding: 0 0 75px 0;
 }
 
 #sound_link a img:hover{
